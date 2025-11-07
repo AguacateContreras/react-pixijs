@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-violet-950: #22003d;
+  --color-violet-975: #1a002e;
+}

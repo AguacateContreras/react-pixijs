@@ -1,0 +1,36 @@
+.custom-slider {
+  width: 100%;
+  height: 0.5rem;
+  background-color: #1a002e;
+  border-radius: 0.25rem;
+  appearance: none;
+  cursor: pointer;
+}
+
+.custom-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  background-color: rgb(167 139 250);
+}
+
+.custom-slider::-webkit-slider-thumb:hover {
+  background-color: rgb(196 181 253);
+}
+
+.custom-slider::-moz-range-thumb {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  border: 0;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  background-color: rgb(167 139 250);
+}
+
+.custom-slider::-moz-range-thumb:hover {
+  background-color: rgb(196 181 253);
+}
